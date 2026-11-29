@@ -1,7 +1,5 @@
 # webhook-relay
 
-_Built with AI assistance._
-
 Delivers webhooks to customer URLs and keeps trying until the customer's
 server answers, without being tricked into calling anything it should not.
 Every request is signed, every retry is stored in Postgres, and a worker that
